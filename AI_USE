@@ -1,0 +1,15 @@
+# AI Use
+
+## Rovan
+
+- Tool used: Claude
+- Question asked: Clarifications and help with loops and user experience and exception messages, I finally asked: "Is this project ready to submit on Blackboard?" I then asked it if there are any fixes or enhances needed before submission.
+- Help received: Claude checked our files against the project requirements and ran our 13 tests. All of them passed. It slightly edited README.md and tests.md and it did not change main.py.
+- Work I did myself: I wrote `StudyTask`, `add_task`, `edit_task`, `search`, `record_session` and `complete_task` (Features 1 and 2). I ran tests 1 to 6, and Sacha and I built the menu, ran test 13 and combined the code together.
+
+## Sacha
+
+- Tool used: ChatGPT
+- Question asked: help with finding bugs "are there any bugs in this code?"
+- Help received: identified bug where the wrong input is reprinted
+- Work I did myself: i wrote `make_plan`, `summary`, `save`, `load`, `read_int`
